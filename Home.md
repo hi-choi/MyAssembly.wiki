@@ -40,3 +40,22 @@ It covers assembly language.<br>
 ## 7. 반복문2 - 중첩 반복문
 * Please refer to the [link](https://pururing-log.tistory.com/50?category=1159077) for details.
 * Example File : [Basic7](https://github.com/hi-choi/MyAssembly/blob/main/Basic7)
+
+***
+# **Assembly Intermediate**
+## 1. 홀짝 게임
+* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/OddEven)
+
+## 2. swap 함수 구현하기
+* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/Swap)
+
+## 3. 총합 구하기
+* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/TotalNumber)
+
+***
+# **Assembly Advanced**
+## 1. 유클리드 호제법을 사용해 최대공약수 구하기
+* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/Euclidean)
+
+## 2. 버블정렬 구현하기
+* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/BubbleSort)
