@@ -1,5 +1,15 @@
 Welcome to the MyAssembly wiki!<br>
 It covers assembly language.<br>
+***
+# **Prologue**
+## 1. QtSpim 설치 방법
+* Please refer to the [link](https://pururing-log.tistory.com/41?category=1159077) for details.
+
+## 2. QtSpim 사용법
+* Please refer to the [link](https://pururing-log.tistory.com/42?category=1159077) for details.
+
+## 3. QtSpim 기본 문법
+* Please refer to the [link](https://pururing-log.tistory.com/44?category=1159077) for details.
 
 ***
 # **Assembly Basic**
