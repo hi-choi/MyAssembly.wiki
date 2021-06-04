@@ -44,18 +44,18 @@ It covers assembly language.<br>
 ***
 # **Assembly Intermediate**
 ## 1. 홀짝 게임
-* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/OddEven)
+* Example File : [OddEven](https://github.com/hi-choi/MyAssembly/blob/main/OddEven)
 
 ## 2. swap 함수 구현하기
-* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/Swap)
+* Example File : [Swap](https://github.com/hi-choi/MyAssembly/blob/main/Swap)
 
 ## 3. 총합 구하기
-* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/TotalNumber)
+* Example File : [TotalNumber](https://github.com/hi-choi/MyAssembly/blob/main/TotalNumber)
 
 ***
 # **Assembly Advanced**
 ## 1. 유클리드 호제법을 사용해 최대공약수 구하기
-* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/Euclidean)
+* Example File : [Euclidean](https://github.com/hi-choi/MyAssembly/blob/main/Euclidean)
 
 ## 2. 버블정렬 구현하기
-* Example File : [Basic6](https://github.com/hi-choi/MyAssembly/blob/main/BubbleSort)
+* Example File : [BubbleSort](https://github.com/hi-choi/MyAssembly/blob/main/BubbleSort)
